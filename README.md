@@ -151,7 +151,7 @@ The diagnosis says the detector is overfitting to low-level image statistics. MR
 ## Repository Structure
 
 ```
-PCB_Defect_Dectection/
+PCB_Defect_Detection/
 ├── experiments/
 │   ├── run1.ipynb                                  # exp_001  PKU-PCB baseline
 │   ├── run2.ipynb                                  # exp_002  Kaggle baseline
@@ -178,8 +178,8 @@ PCB_Defect_Dectection/
 ## Quick Start
 
 ```bash
-git clone https://github.com/paradox-prx/PCB_Defect_Dectection.git
-cd PCB_Defect_Dectection
+git clone https://github.com/paradox-prx/PCB_Defect_Detection.git
+cd PCB_Defect_Detection
 pip install ultralytics timm wandb kagglehub opencv-python pandas matplotlib roboflow
 ```
 
